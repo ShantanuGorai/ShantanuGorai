@@ -1,39 +1,13 @@
-
 <div align="center">
 
-# Shantanu Gorai
-### AI/ML Engineer · Full-Stack Developer · AI Agent Builder
+# Hey, I'm Shantanu Gorai 👋
 
-</div>
+### AI/ML Engineer | Full-Stack Developer
 
----
+Building intelligent applications and solving real-world problems with code. 🚀
 
-```sql
-shan@github:~$ SELECT name, role, focus, builds
-                  FROM developer_profile;
-
-```
-
-| name | role | focus | builds |
-|:---|:---|:---|:---|
-| Shantanu Gorai | AI/ML Engineer | Machine Learning | Intelligent Systems |
-| | Full-Stack Developer | Web Development | Scalable Applications |
-| | AI Engineer | Agentic AI | Autonomous Workflows |
-| | Software Engineer | Problem Solving | Production-Ready Tools |
-
-```text
-(4 rows)
-
-Applied AI/ML Engineer • Full-Stack Developer • AI Agent Builder
-Python · JavaScript · React · Node.js · FastAPI · PyTorch · PostgreSQL · MongoDB
-```
-
-<div align="center">
-
-### LLM reasons → agents execute → systems verify
-
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShantanuGorai)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shantanu-gorai/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShantanuGorai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shantanu-gorai/)
 
 </div>
 
@@ -42,11 +16,11 @@ Python · JavaScript · React · Node.js · FastAPI · PyTorch · PostgreSQL · 
 ## 👨‍💻 About Me
 
 - 🎓 Engineering student graduating in 2027
-- 🤖 Interested in AI, Machine Learning, Deep Learning and Agentic AI
+- 🤖 Interested in Artificial Intelligence, Machine Learning and Deep Learning
 - 🌐 Building full-stack applications with React, Node.js and MongoDB
-- 🧠 Exploring intelligent systems that solve real-world problems
 - 🏆 3rd Place — Code Carnage 24-Hour Hackathon
-- 🎯 Focused on building reliable, scalable and impactful software
+- 🔭 Working on AI/ML projects and practical software solutions
+- 🎯 Goal: Build impactful products and grow as a software engineer
 
 ---
 
@@ -77,7 +51,6 @@ Python · JavaScript · React · Node.js · FastAPI · PyTorch · PostgreSQL · 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ### Databases & Tools
 
@@ -95,13 +68,14 @@ Python · JavaScript · React · Node.js · FastAPI · PyTorch · PostgreSQL · 
 
 AI-powered voice authentication and spoof detection system built during a 24-hour hackathon.
 
-- Voice-based authentication and spoof detection
-- Frontend built using HTML, CSS and JavaScript
+- Voice-based authentication
+- Voice spoof detection
+- Frontend built with HTML, CSS and JavaScript
 - 🏆 3rd Place — Code Carnage 24-Hour Hackathon
 
 ### 📄 AI Resume Parser & Job Matcher
 
-An NLP-powered system for extracting resume information and evaluating candidate compatibility against job descriptions.
+An NLP-powered application that extracts resume information and evaluates candidate compatibility against job descriptions.
 
 - Resume parsing and skill extraction
 - Semantic similarity using Sentence Transformers
@@ -112,18 +86,19 @@ An NLP-powered system for extracting resume information and evaluating candidate
 
 Machine learning-based network anomaly detection using Isolation Forest and network traffic data.
 
-- Network packet analysis using Scapy
-- Anomaly detection and classification
+- Network packet analysis with Scapy
+- Anomaly detection
 - CIC-IDS 2017 dataset
 - Data visualization and model evaluation
 
 ### 📈 Stock Market Analyzer & Backtester
 
-A Python application for analyzing historical market data and evaluating trading strategies.
+A Python-based application for analyzing historical stock prices and evaluating trading strategies.
 
 - Historical market data using yfinance
 - MA20 and MA50 moving-average strategy
-- Strategy backtesting and performance analysis
+- Strategy backtesting
+- Performance analysis
 
 ### 🏡 Real Estate Listing & Property Search Platform
 
@@ -160,10 +135,10 @@ A web application for browsing properties and searching listings using filters.
 
 ## 🤝 Connect With Me
 
-<div align="center">
+<div align="left">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShantanuGorai)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shantanu-gorai/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShantanuGorai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shantanu-gorai/)
 
 </div>
 
@@ -171,6 +146,6 @@ A web application for browsing properties and searching listings using filters.
 
 <div align="center">
 
-**Building intelligent systems that do more than generate text.** 🚀
+**"Building today what I want to see in the world tomorrow."** 🚀
 
 </div>
