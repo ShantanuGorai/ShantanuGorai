@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Shantanu Gorai 👋
+# Hey, I'm Shantanu Gorai 
 
 ### AI/ML Engineer | Full-Stack Developer
 
@@ -13,14 +13,14 @@ Building intelligent applications and solving real-world problems with code. �
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
-- 🎓 Engineering student graduating in 2027
-- 🤖 Interested in Artificial Intelligence, Machine Learning and Deep Learning
-- 🌐 Building full-stack applications with React, Node.js and MongoDB
-- 🏆 3rd Place — Code Carnage 24-Hour Hackathon
-- 🔭 Working on AI/ML projects and practical software solutions
-- 🎯 Goal: Build impactful products and grow as a software engineer
+-  Engineering student graduating in 2027
+-  Interested in Artificial Intelligence, Machine Learning and Deep Learning
+-  Building full-stack applications with React, Node.js and MongoDB
+-  3rd Place — Code Carnage 24-Hour Hackathon
+-  Working on AI/ML projects and practical software solutions
+-  Goal: Build impactful products and grow as a software engineer
 
 ---
 
@@ -62,18 +62,18 @@ Building intelligent applications and solving real-world problems with code. �
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🔐 VocalLock — AI Voice Authentication
+###  VocalLock — AI Voice Authentication
 
 AI-powered voice authentication and spoof detection system built during a 24-hour hackathon.
 
 - Voice-based authentication
 - Voice spoof detection
 - Frontend built with HTML, CSS and JavaScript
-- 🏆 3rd Place — Code Carnage 24-Hour Hackathon
+-  3rd Place — Code Carnage 24-Hour Hackathon
 
-### 📄 AI Resume Parser & Job Matcher
+###  AI Resume Parser & Job Matcher
 
 An NLP-powered application that extracts resume information and evaluates candidate compatibility against job descriptions.
 
@@ -82,7 +82,7 @@ An NLP-powered application that extracts resume information and evaluates candid
 - Candidate ranking and skill-gap identification
 - Job description matching
 
-### 🛡️ Real-Time Network Traffic Classifier
+###  Real-Time Network Traffic Classifier
 
 Machine learning-based network anomaly detection using Isolation Forest and network traffic data.
 
@@ -91,7 +91,7 @@ Machine learning-based network anomaly detection using Isolation Forest and netw
 - CIC-IDS 2017 dataset
 - Data visualization and model evaluation
 
-### 📈 Stock Market Analyzer & Backtester
+###  Stock Market Analyzer & Backtester
 
 A Python-based application for analyzing historical stock prices and evaluating trading strategies.
 
@@ -100,7 +100,7 @@ A Python-based application for analyzing historical stock prices and evaluating 
 - Strategy backtesting
 - Performance analysis
 
-### 🏡 Real Estate Listing & Property Search Platform
+###  Real Estate Listing & Property Search Platform
 
 A web application for browsing properties and searching listings using filters.
 
@@ -110,16 +110,16 @@ A web application for browsing properties and searching listings using filters.
 
 ---
 
-## 🏆 Achievements
+##  Achievements
 
-- 🥉 3rd Place — Code Carnage 24-Hour Hackathon
-- 🥈 Runner-Up — Code Carnage
-- 🚀 Semi-Finalist — Code Breaker Challenge
-- 🌟 Top-5 Finalist — AI-Verse 2.0
+-  3rd Place — Code Carnage 24-Hour Hackathon
+-  Runner-Up — Code Carnage
+-  Semi-Finalist — Code Breaker Challenge
+-  Top-5 Finalist — AI-Verse 2.0
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
@@ -133,7 +133,7 @@ A web application for browsing properties and searching listings using filters.
 
 ---
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 <div align="left">
 
